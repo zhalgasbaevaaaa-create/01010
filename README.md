@@ -151,3 +151,15 @@ npm run dev
 | `npm run build` | ✅ | ✅ |
 | `npm run migrate` | — | ✅ |
 | `npm run seed` | — | ✅ |
+
+---
+
+## 8. Ағымдағы деплой күйі
+
+| | |
+|---|---|
+| **Тірі URL** | https://zhalgasbaevaaaa-create.github.io/01010/ |
+| **Орнату беті** | https://zhalgasbaevaaaa-create.github.io/01010/#/install |
+| Деплой көзі | `gh-pages` бранчы (production build) |
+| GitHub Actions workflow | ⚠️ қолмен қосу керек → [docs/ADD-WORKFLOW.md](docs/ADD-WORKFLOW.md) |
+| Backend + Firebase | ⚠️ баптау керек → [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) |
