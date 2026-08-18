@@ -1,0 +1,11 @@
+{
+  "_comment": "Public runtime configuration. NEVER put private keys or secrets here - this file is served publicly. It contains only public identifiers (Firebase web config is public by design) and URLs.",
+  "apiBaseUrl": "",
+  "assignmentsUrl": "https://classroom.google.com/",
+  "firebase": {
+    "apiKey": "",
+    "authDomain": "",
+    "projectId": "",
+    "appId": ""
+  }
+}

@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# builds
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# ==========================================================
+# SECRETS — never commit (§28, §29, §38)
+# ==========================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*-service-account*.json
+service-account*.json
+credentials.json
+client_secret*.json
+.netrc
+.git-credentials
+
+# editors / os
+.DS_Store
+.idea/
+.vscode/
+*.log
+npm-debug.log*
