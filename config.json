@@ -1,0 +1,10 @@
+{
+  "apiBaseUrl": "",
+  "assignmentsUrl": "https://classroom.google.com/",
+  "firebase": {
+    "apiKey": "",
+    "authDomain": "",
+    "projectId": "",
+    "appId": ""
+  }
+}
